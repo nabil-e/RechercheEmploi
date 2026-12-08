@@ -1,0 +1,4 @@
+• Conception et maintenance d'API REST haute performance avec FastAPI et PostgreSQL pour plus de 50 000 utilisateurs actifs.
+• Automatisation des pipelines de traitement de données quotidiennes en Python, réduisant le temps d'exécution de 40 %.
+• Mise en place de tests unitaires et d'intégration (Pytest) atteignant une couverture de code de 92 %.
+• Collaboration en équipe Agile (Scrum) avec revue de code systématique et déploiement continu via Docker et GitHub Actions.
