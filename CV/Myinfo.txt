@@ -1,3 +1,12 @@
 Nom: El assal
 Prenom: Nabil
 Mail: nabil@gmail.com
+
+Hobbies / Centres d'intérêt :
+
+- Photographie (paysages et architecture)
+- Randonnée en montagne
+- Cuisine internationale
+- Lecture (science-fiction et développement personnel)
+- Jeu de rôle sur table (D&D)
+- Programmation personnelle (projets open source)
